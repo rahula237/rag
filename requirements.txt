@@ -1,0 +1,11 @@
+chromadb==1.5.9
+langchain-text-splitters==1.2.0
+pymupdf==2.3
+requests==2.34.2
+sentence-transformers==6.3.0
+
+# Ollama (required by llm/generator.py) is not a pip package. Install it separately:
+#   Windows: winget install Ollama.Ollama
+#   Linux:   curl -fsSL https://ollama.com/install.sh | sh
+# Then download the model:
+#   ollama pull llama3.2:3b
