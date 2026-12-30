@@ -4,9 +4,9 @@ __pycache__/
 *.pyc
 
 # Secrets
-.env
+# .env
 
 # Local documents and generated data
-/documents/
-/data/
+# /documents/
+# /data/
 /vector_db/
